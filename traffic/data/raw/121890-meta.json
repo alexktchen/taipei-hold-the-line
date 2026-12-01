@@ -69,7 +69,9 @@
     "resourcePathParameters": []
    }
   ],
-  "keyword": [],
+  "keyword": [
+   "AI-Ready Data 詮釋資料框架指標"
+  ],
   "en": {
    "title": "Taipei City traffic signal location",
    "description": "Provide the latitude and longitude coordinates (WGS) of the traffic lights under the jurisdiction of the Taipei City Government.",
